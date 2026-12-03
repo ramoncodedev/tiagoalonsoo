@@ -1,0 +1,20 @@
+{
+  "name": "tiagoalonso",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Site do arquiteto Tiago Alonso — Porto Seguro, BA (RM SITES)",
+  "scripts": {
+    "imagens": "node scripts/baixar-imagens.mjs",
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/build.mjs && node scripts/serve.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist": "^5.3.0",
+    "@fontsource-variable/instrument-sans": "^5.2.0",
+    "@fontsource/barlow-condensed": "^5.2.0"
+  },
+  "optionalDependencies": {
+    "sharp": "^0.33.5"
+  }
+}

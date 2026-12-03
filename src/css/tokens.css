@@ -1,0 +1,29 @@
+/* Design tokens — Tiago Alonso */
+@font-face{font-family:"Geist";font-weight:100 900;font-style:normal;font-display:swap;src:url(/assets/fonts/geist-latin-wght-normal.woff2) format("woff2")}
+/* Fallbacks com métricas ajustadas para evitar salto de layout na troca de fonte */
+@font-face{font-family:"Geist Fallback";src:local("Arial");size-adjust:101%;ascent-override:92%;descent-override:24%;line-gap-override:0%}
+
+:root{
+  --paper:#f5f5f5; --sand:#ebebeb; --ink:#0a0a0a; --moss:#0a0a0a; --clay:#0a0a0a; --gold:#0a0a0a; --mist:#8c8c8c; --white:#fff; --line:rgba(10,10,10,.14); --line-dk:rgba(255,255,255,.16);
+  --font-display:"Geist","Geist Fallback",system-ui,sans-serif;
+  --font-body:"Geist","Geist Fallback",system-ui,sans-serif;
+
+  --step--1:clamp(.8rem,.78rem + .1vw,.875rem);
+  --step-0:clamp(1rem,.97rem + .15vw,1.0625rem);
+  --step-1:clamp(1.15rem,1.08rem + .35vw,1.35rem);
+  --step-2:clamp(1.5rem,1.3rem + 1vw,2.1rem);
+  --step-3:clamp(1.8rem,1.4rem + 1.8vw,3rem);
+  --step-4:clamp(2.3rem,1.5rem + 3.4vw,4.6rem);
+  --step-5:clamp(2.6rem,1.3rem + 5.8vw,6.6rem);
+
+  --gutter:clamp(1.25rem,4vw,3.5rem);
+  --section:clamp(4.5rem,9vw,9rem);
+  --maxw:1440px;
+  --header-h:76px;
+
+  /* Easing e tempos (escala do Emil Kowalski) */
+  --ease-out:cubic-bezier(.23,1,.32,1);
+  --ease-in-out:cubic-bezier(.77,0,.175,1);
+  --ease-drawer:cubic-bezier(.32,.72,0,1);
+  --t-press:160ms; --t-ui:220ms; --t-reveal:700ms;
+}
